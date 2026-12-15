@@ -50,12 +50,14 @@ export const nav = [
   { label: "Why YOGa", href: "/technology" },
   { label: "Where It Works", href: "/technology#spaces" },
   { label: "FAQ", href: "/technology#faq" },
+  { label: "Blog", href: "/blog" },
 ] as const;
 
 /** The two routes, in one place, so cross-page links stay consistent. */
 export const routes = {
   home: "/",
   technology: "/technology",
+  blog: "/blog",
   join: "/#join",
   assessment: "/#assessment",
 } as const;
