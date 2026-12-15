@@ -63,6 +63,41 @@ git push -u origin blog/your-post-name
 
 Then open a pull request. If the build fails, the error will name the file and the missing field.
 
+## Writing a post with AI
+
+You don't need to write Markdown yourself — AI tools output it by default.
+
+**Option A — ChatGPT / Claude / Gemini chat.** Paste the prompt below, fill in the `< >` parts,
+then copy the reply into a new file here (e.g. `content/blog/clean-air-for-gyms.md`).
+
+```
+Write a blog post for PureHabitat, the authorized dealer for YOGa Clean Air in India.
+Topic: <topic>
+
+Output ONLY a Markdown file, starting with this header:
+---
+title: "<title>"
+description: "<1–2 sentence summary>"
+date: <YYYY-MM-DD>
+author: <name>
+---
+
+Rules:
+- Use ## for section headings, never a single #.
+- 500–800 words, plain and practical, for Indian homeowners, offices, gyms and schools.
+- Never use the word "partner". People who refer clients are "referrers" or "members of the Referral Network".
+- Do not invent product figures or claims about YOGa Clean Air.
+- End with a link to book a free assessment: [Book one here](/#assessment)
+```
+
+**Option B — Claude Code or Cursor inside this repo.** Just ask: `Write a blog post about <topic>`. The tool reads `AGENTS.md`, which already has the format and the rules, and creates the file.
+
+**Before you push an AI-written post:**
+
+- Read it through and check every fact — AI tools can invent numbers and health claims.
+- AI-generated public content needs Technology Intake review before it goes live.
+- Then follow step 5 above (`npm run build`, branch, push, pull request).
+
 ## House rules for copy
 
 - Never call our referrers "partners" — they are **referrers** or **members** of the Referral Network.
